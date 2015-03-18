@@ -9,6 +9,7 @@ ___
 - LESS/CSS http://lesscss.org/
 - node.JS http://nodejs.org/ - Version: 0.12.0
 - Trello https://trello.com/
+- LaTeX2e latex-project.org/ltnews/ - 2014/05/01 LaTeX2e News Issue 21
 
 ___
 
