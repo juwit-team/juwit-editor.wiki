@@ -17,7 +17,7 @@
 - Textausrichtung zentriert
 - Kopfzeilen
 - Fußzeilen
-- Briefkopf
+- Briefkopf http://upload.wikimedia.org/wikipedia/commons/0/00/DIN_5008_Form_B.svg
 - Tastenkürzel für alle gängigen Operationen (copy&paste, B, I, U, Bearbeitung beenden)
 - erstellt HTML5-Code
 - wandelt HTML5-Code in LaTeX
