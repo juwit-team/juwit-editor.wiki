@@ -3,7 +3,7 @@ ___
 
 ## Technologien
 
-- GIT https://git.imp.fu-berlin.de/
+- GIT https://github.com/
 - AngularJS https://angularjs.org/ 
 - (self)HTML5 http://www.selfhtml5.org/ - Version: 5
 - LESS/CSS http://lesscss.org/
