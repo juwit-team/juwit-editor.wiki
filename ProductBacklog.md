@@ -1,6 +1,6 @@
 [home](home)
 
-# Product Backlog - **juwit** | **ju**_st **w**rite **it**
+# Product Backlog - **juwit** | **ju**st **w**rite **it**
 
 ## Frontend
 
