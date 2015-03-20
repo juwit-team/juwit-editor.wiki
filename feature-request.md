@@ -20,6 +20,7 @@
 - Nachtmodus
 - Drag&Drop
 - Frei platzierbare Bilder
+- Unterstützung aller UTF-8 Zeichen
 
 ### Preview
 - lauffähig ohne java script
