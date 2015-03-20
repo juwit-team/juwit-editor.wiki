@@ -2,19 +2,19 @@
 
 Team
 ----
-- Chris Hofer   : hofer.chris91(at)googlemail.com  / 01573769621Neun
-- Oliver Burr   : oliver.burr(at)fu-berlin.de      / 0163 699150Sieben
-- Thomas Repmann: thomas.repmann(at)web.de         / 0173861481Zwei
-- Lukas         : lukas9(at)zedat.fu-berlin.de     / 030 213429Acht
-- Max           : max.stauss(at)gmail.com          / 0173-545527Sechs
+- Chris Hofer
+- Oliver Burr
+- Thomas Repmann
+- Lukas
+- Max
 
 Scrum Master
 ------------
-- Aljoscha Pinz : pinz(at)zedat.fu-berlin.de       / 0176-3449941Null
+- Aljoscha Pinz
 
 Product Owner
 -------------
-- Faase (Sebastian) : sebastian(at)faase.org       / 0152-3354813Acht
+- Faase (Sebastian)
 
 Mailingliste
 ------------
@@ -25,7 +25,7 @@ Teamspeak 3 Server
 ------------------
 - IP: ucworks.org:1338
 - PW: 1338
-- DL: http://www.teamspeak.com/?page=downloads
+- DL: http://www.teamspeak.com/?page=down           : max.stauss(at)gmail.com          / 0173-545527Sechsloads
 
 Kursleitung
 -----------
