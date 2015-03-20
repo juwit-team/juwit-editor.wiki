@@ -21,12 +21,6 @@ Mailingliste
 - Um eine Nachricht an alle Listenmitglieder zu senden, schickt diese an:
 - swp1415-wysiwyg-editor@lists.fu-berlin.de
 
-Teamspeak 3 Server
-------------------
-- IP: ucworks.org:1338
-- PW: 1338
-- DL: http://www.teamspeak.com/?page=down           : max.stauss(at)gmail.com          / 0173-545527Sechsloads
-
 Kursleitung
 -----------
 - Paul Podlech - p.podlech(at)fu-berlin.de 
