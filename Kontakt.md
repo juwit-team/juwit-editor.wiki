@@ -2,15 +2,15 @@
 
 Team
 ----
-- Chris Hofer
-- Oliver Burr
-- Thomas Repmann
+- Chris
+- Oliver
+- Thomas
 - Lukas
 - Max
 
 Scrum Master
 ------------
-- Aljoscha Pinz
+- Aljoscha
 
 Product Owner
 -------------
